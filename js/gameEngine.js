@@ -31,7 +31,7 @@ function buildPrizeDeck(settings) {
       consolationIndex: null,
       title: safe.prizes.epic.title,
       subtitle: safe.prizes.epic.subtitle,
-      message: 'เฮ้ย ได้เพชร!! ออกมารับของขวัญจากครูบิวได้เลย!',
+      message: 'ว้ายย ได้รางวัล!! ดวงมาแรงมาก ออกมารับของขวัญจากครูบิวได้เลย!',
     });
   }
 
@@ -42,7 +42,7 @@ function buildPrizeDeck(settings) {
       consolationIndex: null,
       title: safe.prizes.rare.title,
       subtitle: safe.prizes.rare.subtitle,
-      message: 'แจ่มเลย! เปิดเจอมรกต ออกมารับของขวัญจากครูอาร์ทได้เลย!',
+      message: 'เฮ้ย ไม่เกลือเว้ย!! ออกมารับของขวัญจากครูอาร์ทได้เลย!',
     });
   }
 
@@ -130,8 +130,8 @@ export function revealAllBoxes(board) {
 
 const MAJOR_MESSAGES = Object.freeze({
   legendary: 'แตกแล้ว!! ดวงดีเกินต้าน ออกมารับของขวัญพิเศษจากครูบิวได้เลย!',
-  epic: 'เฮ้ย ได้เพชร!! ออกมารับของขวัญจากครูบิวได้เลย!',
-  rare: 'แจ่มเลย! เปิดเจอมรกต ออกมารับของขวัญจากครูอาร์ทได้เลย!',
+  epic: 'ว้ายย ได้รางวัล!! ดวงมาแรงมาก ออกมารับของขวัญจากครูบิวได้เลย!',
+  rare: 'เฮ้ย ไม่เกลือเว้ย!! ออกมารับของขวัญจากครูอาร์ทได้เลย!',
 });
 
 export function applySettingsToBoard(board, settings) {

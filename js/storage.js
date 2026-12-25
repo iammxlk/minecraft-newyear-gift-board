@@ -2,9 +2,9 @@ import { TIERS, TOTAL_BOXES, createDefaultSettings, sanitizeSettings } from './d
 import { applySettingsToBoard } from './gameEngine.js';
 
 export const STORAGE_KEYS = Object.freeze({
-  settings: 'mc_ny_gift_board_settings_v2',
-  board: 'mc_ny_gift_board_state_v2',
-  muted: 'mc_ny_gift_board_muted_v2',
+  settings: 'mc_ny_gift_board_settings_v3',
+  board: 'mc_ny_gift_board_state_v3',
+  muted: 'mc_ny_gift_board_muted_v3',
 });
 
 function getStorage(storageLike) {
