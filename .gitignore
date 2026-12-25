@@ -1,0 +1,15 @@
+# Runtime & verification scratch artifacts
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/config.local.json
+.impeccable/hook.cache.json
+
+# Vercel local link metadata
+.vercel/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/

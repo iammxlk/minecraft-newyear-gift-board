@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>เปิดกล่องของขวัญปีใหม่ 21 ช่อง — Minecraft x New Year Party</title>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect x='1' y='2' width='14' height='12' fill='%231A1006'/%3E%3Crect x='2' y='3' width='12' height='10' fill='%23EAB308'/%3E%3Crect x='2' y='3' width='12' height='2' fill='%23FDE047'/%3E%3Crect x='2' y='11' width='12' height='2' fill='%23A16207'/%3E%3Crect x='7' y='3' width='2' height='10' fill='%23DC2626'/%3E%3Crect x='2' y='6' width='12' height='2' fill='%23EF4444'/%3E%3Crect x='6' y='6' width='4' height='3' fill='%23FEF08A'/%3E%3Crect x='7' y='7' width='2' height='1' fill='%2392400E'/%3E%3C/svg%3E"
+  />
+  <link rel="stylesheet" href="styles/fonts.css" />
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <!-- Background Minecraft Night Sky & Pixel Snow -->
+  <canvas id="bg-canvas" class="canvas-layer" aria-hidden="true"></canvas>
+
+  <!-- Main 16:9 Single-Viewport Stage -->
+  <div class="app-shell" id="app-shell">
+    <!-- Top HUD: Title + XP Remaining Bar + Hotbar Major Prize Tracker + Teacher Controls -->
+    <header class="hud" aria-label="แถบสถานะเกมและปุ่มควบคุม">
+      <div class="hud-brand">
+        <div class="hud-brand__emblem" id="brand-emblem" aria-hidden="true"></div>
+        <div class="hud-brand__text">
+          <h1 class="hud-title">เปิดกล่องของขวัญปีใหม่ 21 ช่อง</h1>
+          <div class="xp-status">
+            <div class="xp-bar" role="progressbar" aria-label="จำนวนกล่องที่เหลือ" aria-valuemin="0" aria-valuemax="21" aria-valuenow="21" id="xp-bar">
+              <div class="xp-bar__fill" id="xp-bar-fill"></div>
+              <div class="xp-bar__segments"></div>
+            </div>
+            <span class="xp-status__label tabular">เหลือ <strong id="remaining-count">21</strong> / 21 กล่อง</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Center Minecraft Hotbar: Live Remaining Major Prizes -->
+      <section class="hud-hotbar" aria-label="รางวัลใหญ่ที่ยังอยู่ในบอร์ด">
+        <div class="hotbar-slot hotbar-slot--legendary" id="slot-legendary">
+          <span class="hotbar-slot__icon" id="icon-slot-legendary"></span>
+          <div class="hotbar-slot__info">
+            <span class="hotbar-slot__name" id="name-slot-legendary">ครูบิวพิเศษ</span>
+            <span class="hotbar-slot__count tabular" id="count-legendary">1 / 1</span>
+          </div>
+        </div>
+        <div class="hotbar-slot hotbar-slot--epic" id="slot-epic">
+          <span class="hotbar-slot__icon" id="icon-slot-epic"></span>
+          <div class="hotbar-slot__info">
+            <span class="hotbar-slot__name" id="name-slot-epic">ครูบิวปกติ</span>
+            <span class="hotbar-slot__count tabular" id="count-epic">2 / 2</span>
+          </div>
+        </div>
+        <div class="hotbar-slot hotbar-slot--rare" id="slot-rare">
+          <span class="hotbar-slot__icon" id="icon-slot-rare"></span>
+          <div class="hotbar-slot__info">
+            <span class="hotbar-slot__name" id="name-slot-rare">ครูอาร์ท</span>
+            <span class="hotbar-slot__count tabular" id="count-rare">2 / 2</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Teacher Control Toolbar -->
+      <nav class="hud-controls" aria-label="เครื่องมือสำหรับครู">
+        <button type="button" class="mc-btn" id="btn-mute" title="เปิด/ปิดเสียง" aria-pressed="false">
+          <span id="icon-mute"></span>
+          <span class="mc-btn__text" id="label-mute">เสียง</span>
+        </button>
+        <button type="button" class="mc-btn" id="btn-fullscreen" title="เปิดเต็มจอ (Fullscreen)">
+          <span id="icon-fullscreen"></span>
+          <span class="mc-btn__text" id="label-fullscreen">เต็มจอ</span>
+        </button>
+        <button type="button" class="mc-btn" id="btn-settings" title="แก้ชื่อรางวัลและคำอวยพร">
+          <span id="icon-settings"></span>
+          <span class="mc-btn__text">ตั้งค่า</span>
+        </button>
+        <button type="button" class="mc-btn mc-btn--gold" id="btn-summary" title="ดูสรุปรางวัลและเปิดเฉลยทั้งหมด">
+          <span id="icon-summary"></span>
+          <span class="mc-btn__text">สรุปผล</span>
+        </button>
+        <button type="button" class="mc-btn mc-btn--danger" id="btn-reset" title="เริ่มรอบใหม่และสุ่มกล่อง">
+          <span id="icon-reset"></span>
+          <span class="mc-btn__text">รีเซ็ต</span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- Centerpiece: 7 Columns x 3 Rows (21 Boxes) -->
+    <main class="board-stage">
+      <div class="gift-grid" id="gift-grid" role="region" aria-label="บอร์ดกล่องของขวัญ 1 ถึง 21"></div>
+    </main>
+
+    <!-- Bottom Snowy Grass Minecraft Horizon -->
+    <div class="snowy-ground" aria-hidden="true"></div>
+  </div>
+
+  <!-- Modal Background Scrim (below Fireworks canvas so fireworks burst brightly around dialogs) -->
+  <div id="modal-scrim" class="modal-scrim" hidden aria-hidden="true"></div>
+
+  <!-- Foreground FX Canvas: Block Breaking Debris & Pixel Fireworks -->
+  <canvas id="fx-canvas" class="canvas-layer" aria-hidden="true"></canvas>
+
+  <!-- Live Screen Reader Announcements -->
+  <div id="live-region" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Toast Feedback -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- ======================================================================
+       MODAL 1: Box Reveal Popup
+       ====================================================================== -->
+  <div class="modal-backdrop" id="reveal-modal" role="dialog" aria-modal="true" aria-labelledby="reveal-title" hidden>
+    <div class="modal-panel modal-panel--reveal" id="reveal-panel">
+      <span class="reveal-corners" aria-hidden="true"></span>
+      <div class="reveal-content">
+        <div class="reveal-icon-frame" id="reveal-icon"></div>
+        <h2 class="reveal-title" id="reveal-title"></h2>
+        <div class="reveal-meta-row">
+          <span class="tier-pill tabular" id="reveal-box-num"></span>
+          <span class="tier-pill tier-pill--rarity" id="reveal-tier-badge"></span>
+        </div>
+        <p class="reveal-message" id="reveal-message"></p>
+
+        <div class="winner-capture" id="winner-capture" hidden>
+          <label class="winner-capture__label" for="winner-input">จดชื่อ / เลขที่คนได้รางวัล (ไม่ใส่ก็ได้)</label>
+          <input
+            type="text"
+            id="winner-input"
+            class="mc-input"
+            maxlength="60"
+            autocomplete="off"
+            placeholder="เช่น มิ้นต์ เลขที่ 14"
+          />
+        </div>
+
+        <div class="reveal-actions">
+          <button type="button" class="mc-btn mc-btn--primary mc-btn--lg" id="btn-reveal-close">
+            เปิดกล่องต่อไป
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       MODAL 2: Teacher Settings (Edit Rewards & 16 Blessings -> localStorage)
+       ====================================================================== -->
+  <div class="modal-backdrop" id="settings-modal" role="dialog" aria-modal="true" aria-labelledby="settings-title" hidden>
+    <div class="modal-panel modal-panel--utility">
+      <div class="modal-header">
+        <h2 class="modal-header__title" id="settings-title">
+          <span id="icon-settings-heading"></span>
+          <span>แก้ไขรางวัลและคำอวยพร</span>
+        </h2>
+        <button type="button" class="mc-btn modal-close" data-close-modal="settings-modal" aria-label="ปิดหน้าต่างตั้งค่า">
+          <span class="icon-close-slot"></span>
+        </button>
+      </div>
+      <form id="settings-form" class="modal-body modal-scroll">
+        <div class="settings-section">
+          <h3 class="settings-section__heading">ชื่อรางวัลใหญ่ (ครูบิวพิเศษ 1 • ครูบิวปกติ 2 • ครูอาร์ท 2)</h3>
+          <div class="settings-grid-prizes">
+            <div class="field-group">
+              <label class="field-group__label" for="input-legendary-title">
+                <span id="icon-set-legendary"></span>
+                <span>รางวัลพิเศษ (1 ชิ้น)</span>
+              </label>
+              <input type="text" id="input-legendary-title" class="mc-input" maxlength="80" required />
+            </div>
+            <div class="field-group">
+              <label class="field-group__label" for="input-epic-title">
+                <span id="icon-set-epic"></span>
+                <span>รางวัลปกติครูบิว (2 ชิ้น)</span>
+              </label>
+              <input type="text" id="input-epic-title" class="mc-input" maxlength="80" required />
+            </div>
+            <div class="field-group">
+              <label class="field-group__label" for="input-rare-title">
+                <span id="icon-set-rare"></span>
+                <span>รางวัลครูอาร์ท (2 ชิ้น)</span>
+              </label>
+              <input type="text" id="input-rare-title" class="mc-input" maxlength="80" required />
+            </div>
+          </div>
+        </div>
+
+        <div class="settings-section">
+          <h3 class="settings-section__heading">ข้อความปลอบใจทั้ง 16 ช่อง</h3>
+          <div class="consolation-list" id="settings-consolations"></div>
+        </div>
+      </form>
+      <div class="modal-footer">
+        <button type="button" class="mc-btn" id="btn-settings-defaults">ใช้ข้อความเดิม</button>
+        <div class="modal-footer__group">
+          <button type="button" class="mc-btn" data-close-modal="settings-modal">ยกเลิก</button>
+          <button type="submit" form="settings-form" class="mc-btn mc-btn--primary" id="btn-settings-save">บันทึก</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       MODAL 3: Reset & Reshuffle Confirmation
+       ====================================================================== -->
+  <div class="modal-backdrop" id="reset-modal" role="dialog" aria-modal="true" aria-labelledby="reset-title" hidden>
+    <div class="modal-panel modal-panel--confirm">
+      <div class="modal-header">
+        <h2 class="modal-header__title" id="reset-title">
+          <span id="icon-reset-heading"></span>
+          <span>เริ่มรอบใหม่และสุ่มกล่อง?</span>
+        </h2>
+        <button type="button" class="mc-btn modal-close" data-close-modal="reset-modal" aria-label="ปิดหน้าต่างยืนยันรีเซ็ต">
+          <span class="icon-close-slot"></span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p class="confirm-copy">
+          กล่องที่เปิดไปแล้วกับรายชื่อคนได้รางวัลจะถูกล้าง แล้วสุ่มตำแหน่งใหม่ทั้ง 21 กล่องเลยนะ
+        </p>
+        <p class="confirm-meta tabular" id="reset-status-summary"></p>
+      </div>
+      <div class="modal-footer">
+        <div class="modal-footer__group">
+          <button type="button" class="mc-btn" data-close-modal="reset-modal">ยังไม่รีเซ็ต</button>
+          <button type="button" class="mc-btn mc-btn--danger" id="btn-confirm-reset">สุ่มใหม่เลย</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       MODAL 4: Summary Table & Reveal All
+       ====================================================================== -->
+  <div class="modal-backdrop" id="summary-modal" role="dialog" aria-modal="true" aria-labelledby="summary-title" hidden>
+    <div class="modal-panel modal-panel--utility">
+      <div class="modal-header">
+        <h2 class="modal-header__title" id="summary-title">
+          <span id="icon-summary-heading"></span>
+          <span>สรุปรางวัลและสถานะบอร์ด</span>
+        </h2>
+        <button type="button" class="mc-btn modal-close" data-close-modal="summary-modal" aria-label="ปิดหน้าต่างสรุปรางวัล">
+          <span class="icon-close-slot"></span>
+        </button>
+      </div>
+      <div class="modal-body modal-scroll">
+        <div class="summary-banner">
+          <div class="summary-banner__stat tabular" id="summary-progress-text"></div>
+          <button type="button" class="mc-btn mc-btn--gold" id="btn-reveal-all">เปิดเฉลยที่เหลือทั้งหมด</button>
+        </div>
+
+        <table class="summary-table" aria-label="รายชื่อคนได้รางวัลใหญ่ทั้ง 5 ชิ้น">
+          <thead>
+            <tr>
+              <th>ช่อง</th>
+              <th>รางวัล</th>
+              <th>สถานะ</th>
+              <th>คนได้รางวัล</th>
+            </tr>
+          </thead>
+          <tbody id="summary-major-tbody"></tbody>
+        </table>
+
+        <div class="settings-section">
+          <h3 class="settings-section__heading">ดูครบทั้ง 21 กล่อง</h3>
+          <div class="summary-mini-grid" id="summary-mini-grid"></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <div class="modal-footer__group">
+          <button type="button" class="mc-btn mc-btn--primary" data-close-modal="summary-modal">ปิด</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

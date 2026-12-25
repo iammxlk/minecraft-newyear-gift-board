@@ -1,0 +1,10 @@
+{
+  "name": "minecraft-newyear-gift-board",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minecraft x New Year Party 21-Box Classroom Gift Board",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}

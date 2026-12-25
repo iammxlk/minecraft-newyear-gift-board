@@ -1,0 +1,1138 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-25T01:32:48Z",
+  "title": "Design System: Minecraft x New Year Gift Board",
+  "extensions": {
+    "colorMeta": {
+      "block-gold": {
+        "role": "primary",
+        "displayName": "Lucky Block Gold",
+        "canonical": "oklch(77.1% 0.147 79.2)",
+        "tonalRamp": [
+          "oklch(16% 0.054 79.2)",
+          "oklch(27% 0.089 79.2)",
+          "oklch(39% 0.126 79.2)",
+          "oklch(51% 0.154 79.2)",
+          "oklch(63% 0.154 79.2)",
+          "oklch(75% 0.126 79.2)",
+          "oklch(86% 0.08 79.2)",
+          "oklch(95% 0.034 79.2)"
+        ]
+      },
+      "block-gold-bright": {
+        "role": "primary",
+        "displayName": "Bright Block Gold",
+        "canonical": "oklch(85.4% 0.15 88.7)",
+        "tonalRamp": [
+          "oklch(16% 0.055 88.7)",
+          "oklch(27% 0.091 88.7)",
+          "oklch(39% 0.129 88.7)",
+          "oklch(51% 0.158 88.7)",
+          "oklch(63% 0.158 88.7)",
+          "oklch(75% 0.129 88.7)",
+          "oklch(86% 0.082 88.7)",
+          "oklch(95% 0.035 88.7)"
+        ]
+      },
+      "block-gold-top": {
+        "role": "primary",
+        "displayName": "Sunlit Gold Bevel",
+        "canonical": "oklch(92.5% 0.125 95.9)",
+        "tonalRamp": [
+          "oklch(16% 0.046 95.9)",
+          "oklch(27% 0.076 95.9)",
+          "oklch(39% 0.108 95.9)",
+          "oklch(51% 0.132 95.9)",
+          "oklch(63% 0.132 95.9)",
+          "oklch(75% 0.108 95.9)",
+          "oklch(86% 0.068 95.9)",
+          "oklch(95% 0.029 95.9)"
+        ]
+      },
+      "block-gold-deep": {
+        "role": "primary",
+        "displayName": "Shadowed Gold Bevel",
+        "canonical": "oklch(54.4% 0.115 66.3)",
+        "tonalRamp": [
+          "oklch(16% 0.042 66.3)",
+          "oklch(27% 0.07 66.3)",
+          "oklch(39% 0.099 66.3)",
+          "oklch(51% 0.121 66.3)",
+          "oklch(63% 0.121 66.3)",
+          "oklch(75% 0.099 66.3)",
+          "oklch(86% 0.063 66.3)",
+          "oklch(95% 0.027 66.3)"
+        ]
+      },
+      "block-gold-edge": {
+        "role": "primary",
+        "displayName": "Bronze Rivet Edge",
+        "canonical": "oklch(33.4% 0.069 66)",
+        "tonalRamp": [
+          "oklch(16% 0.025 66)",
+          "oklch(27% 0.042 66)",
+          "oklch(39% 0.06 66)",
+          "oklch(51% 0.073 66)",
+          "oklch(63% 0.073 66)",
+          "oklch(75% 0.06 66)",
+          "oklch(86% 0.038 66)",
+          "oklch(95% 0.016 66)"
+        ]
+      },
+      "chest-gold-base": {
+        "role": "primary",
+        "displayName": "Treasure Chest Plank Gold",
+        "canonical": "oklch(75.7% 0.149 77.5)",
+        "tonalRamp": [
+          "oklch(16% 0.055 77.5)",
+          "oklch(27% 0.091 77.5)",
+          "oklch(39% 0.129 77.5)",
+          "oklch(51% 0.157 77.5)",
+          "oklch(63% 0.157 77.5)",
+          "oklch(75% 0.129 77.5)",
+          "oklch(86% 0.082 77.5)",
+          "oklch(95% 0.035 77.5)"
+        ]
+      },
+      "chest-gold-lid": {
+        "role": "primary",
+        "displayName": "Chest Lid Highlight",
+        "canonical": "oklch(90.6% 0.138 96.8)",
+        "tonalRamp": [
+          "oklch(16% 0.051 96.8)",
+          "oklch(27% 0.084 96.8)",
+          "oklch(39% 0.119 96.8)",
+          "oklch(51% 0.145 96.8)",
+          "oklch(63% 0.145 96.8)",
+          "oklch(75% 0.119 96.8)",
+          "oklch(86% 0.076 96.8)",
+          "oklch(95% 0.032 96.8)"
+        ]
+      },
+      "chest-gold-bevel-top": {
+        "role": "primary",
+        "displayName": "Chest Top Bevel",
+        "canonical": "oklch(93.1% 0.123 97.2)",
+        "tonalRamp": [
+          "oklch(16% 0.045 97.2)",
+          "oklch(27% 0.075 97.2)",
+          "oklch(39% 0.106 97.2)",
+          "oklch(51% 0.129 97.2)",
+          "oklch(63% 0.129 97.2)",
+          "oklch(75% 0.106 97.2)",
+          "oklch(86% 0.067 97.2)",
+          "oklch(95% 0.028 97.2)"
+        ]
+      },
+      "chest-gold-bevel-deep": {
+        "role": "primary",
+        "displayName": "Chest Shadow Bevel",
+        "canonical": "oklch(49.1% 0.107 63.5)",
+        "tonalRamp": [
+          "oklch(16% 0.039 63.5)",
+          "oklch(27% 0.065 63.5)",
+          "oklch(39% 0.092 63.5)",
+          "oklch(51% 0.112 63.5)",
+          "oklch(63% 0.112 63.5)",
+          "oklch(75% 0.092 63.5)",
+          "oklch(86% 0.058 63.5)",
+          "oklch(95% 0.025 63.5)"
+        ]
+      },
+      "chest-lid-seam": {
+        "role": "primary",
+        "displayName": "Chest Lid Seam",
+        "canonical": "oklch(36% 0.079 61.5)",
+        "tonalRamp": [
+          "oklch(16% 0.029 61.5)",
+          "oklch(27% 0.048 61.5)",
+          "oklch(39% 0.068 61.5)",
+          "oklch(51% 0.083 61.5)",
+          "oklch(63% 0.083 61.5)",
+          "oklch(75% 0.068 61.5)",
+          "oklch(86% 0.043 61.5)",
+          "oklch(95% 0.018 61.5)"
+        ]
+      },
+      "chest-ribbon-crimson": {
+        "role": "primary",
+        "displayName": "Chest Ribbon Crimson",
+        "canonical": "oklch(57.7% 0.215 27.3)",
+        "tonalRamp": [
+          "oklch(16% 0.079 27.3)",
+          "oklch(27% 0.131 27.3)",
+          "oklch(39% 0.185 27.3)",
+          "oklch(51% 0.226 27.3)",
+          "oklch(63% 0.226 27.3)",
+          "oklch(75% 0.185 27.3)",
+          "oklch(86% 0.117 27.3)",
+          "oklch(95% 0.05 27.3)"
+        ]
+      },
+      "chest-clasp-brass": {
+        "role": "primary",
+        "displayName": "Chest Clasp Brass",
+        "canonical": "oklch(55.5% 0.145 49)",
+        "tonalRamp": [
+          "oklch(16% 0.053 49)",
+          "oklch(27% 0.089 49)",
+          "oklch(39% 0.125 49)",
+          "oklch(51% 0.153 49)",
+          "oklch(63% 0.153 49)",
+          "oklch(75% 0.125 49)",
+          "oklch(86% 0.079 49)",
+          "oklch(95% 0.034 49)"
+        ]
+      },
+      "legendary-gold": {
+        "role": "primary",
+        "displayName": "Festival Stage Gold",
+        "canonical": "oklch(86.1% 0.173 91.9)",
+        "tonalRamp": [
+          "oklch(16% 0.064 91.9)",
+          "oklch(27% 0.105 91.9)",
+          "oklch(39% 0.149 91.9)",
+          "oklch(51% 0.182 91.9)",
+          "oklch(63% 0.182 91.9)",
+          "oklch(75% 0.149 91.9)",
+          "oklch(86% 0.095 91.9)",
+          "oklch(95% 0.04 91.9)"
+        ]
+      },
+      "last-opened-glow": {
+        "role": "primary",
+        "displayName": "Last-Opened Highlight Gold",
+        "canonical": "oklch(94.5% 0.124 101.5)",
+        "tonalRamp": [
+          "oklch(16% 0.046 101.5)",
+          "oklch(27% 0.076 101.5)",
+          "oklch(39% 0.107 101.5)",
+          "oklch(51% 0.131 101.5)",
+          "oklch(63% 0.131 101.5)",
+          "oklch(75% 0.107 101.5)",
+          "oklch(86% 0.068 101.5)",
+          "oklch(95% 0.029 101.5)"
+        ]
+      },
+      "ribbon-red": {
+        "role": "primary",
+        "displayName": "Festive Ribbon Crimson",
+        "canonical": "oklch(58.7% 0.198 25.2)",
+        "tonalRamp": [
+          "oklch(16% 0.073 25.2)",
+          "oklch(27% 0.12 25.2)",
+          "oklch(39% 0.17 25.2)",
+          "oklch(51% 0.208 25.2)",
+          "oklch(63% 0.208 25.2)",
+          "oklch(75% 0.17 25.2)",
+          "oklch(86% 0.108 25.2)",
+          "oklch(95% 0.046 25.2)"
+        ]
+      },
+      "legendary-bg": {
+        "role": "secondary",
+        "displayName": "Enchanted Netherite Base",
+        "canonical": "oklch(20.7% 0.075 296.6)",
+        "tonalRamp": [
+          "oklch(16% 0.027 296.6)",
+          "oklch(27% 0.045 296.6)",
+          "oklch(39% 0.064 296.6)",
+          "oklch(51% 0.078 296.6)",
+          "oklch(63% 0.078 296.6)",
+          "oklch(75% 0.064 296.6)",
+          "oklch(86% 0.041 296.6)",
+          "oklch(95% 0.017 296.6)"
+        ]
+      },
+      "legendary-mid": {
+        "role": "secondary",
+        "displayName": "Enchanted Violet Mid",
+        "canonical": "oklch(49.6% 0.237 301.9)",
+        "tonalRamp": [
+          "oklch(16% 0.087 301.9)",
+          "oklch(27% 0.144 301.9)",
+          "oklch(39% 0.204 301.9)",
+          "oklch(51% 0.249 301.9)",
+          "oklch(63% 0.249 301.9)",
+          "oklch(75% 0.204 301.9)",
+          "oklch(86% 0.129 301.9)",
+          "oklch(95% 0.055 301.9)"
+        ]
+      },
+      "legendary-accent": {
+        "role": "secondary",
+        "displayName": "Enchanted Amethyst",
+        "canonical": "oklch(72.2% 0.177 305.5)",
+        "tonalRamp": [
+          "oklch(16% 0.065 305.5)",
+          "oklch(27% 0.108 305.5)",
+          "oklch(39% 0.152 305.5)",
+          "oklch(51% 0.186 305.5)",
+          "oklch(63% 0.186 305.5)",
+          "oklch(75% 0.152 305.5)",
+          "oklch(86% 0.096 305.5)",
+          "oklch(95% 0.041 305.5)"
+        ]
+      },
+      "legendary-text": {
+        "role": "secondary",
+        "displayName": "Enchanted Parchment",
+        "canonical": "oklch(96.2% 0.058 95.6)",
+        "tonalRamp": [
+          "oklch(16% 0.021 95.6)",
+          "oklch(27% 0.035 95.6)",
+          "oklch(39% 0.05 95.6)",
+          "oklch(51% 0.061 95.6)",
+          "oklch(63% 0.061 95.6)",
+          "oklch(75% 0.05 95.6)",
+          "oklch(86% 0.032 95.6)",
+          "oklch(95% 0.013 95.6)"
+        ]
+      },
+      "epic-bg": {
+        "role": "secondary",
+        "displayName": "Deep Diamond Slate",
+        "canonical": "oklch(25.7% 0.044 238.8)",
+        "tonalRamp": [
+          "oklch(16% 0.016 238.8)",
+          "oklch(27% 0.027 238.8)",
+          "oklch(39% 0.038 238.8)",
+          "oklch(51% 0.046 238.8)",
+          "oklch(63% 0.046 238.8)",
+          "oklch(75% 0.038 238.8)",
+          "oklch(86% 0.024 238.8)",
+          "oklch(95% 0.01 238.8)"
+        ]
+      },
+      "epic-pill-bg": {
+        "role": "secondary",
+        "displayName": "Diamond Pill Teal",
+        "canonical": "oklch(52% 0.094 223.1)",
+        "tonalRamp": [
+          "oklch(16% 0.034 223.1)",
+          "oklch(27% 0.057 223.1)",
+          "oklch(39% 0.081 223.1)",
+          "oklch(51% 0.098 223.1)",
+          "oklch(63% 0.098 223.1)",
+          "oklch(75% 0.081 223.1)",
+          "oklch(86% 0.051 223.1)",
+          "oklch(95% 0.022 223.1)"
+        ]
+      },
+      "epic-accent": {
+        "role": "secondary",
+        "displayName": "Diamond Cyan",
+        "canonical": "oklch(83.1% 0.135 197.3)",
+        "tonalRamp": [
+          "oklch(16% 0.049 197.3)",
+          "oklch(27% 0.082 197.3)",
+          "oklch(39% 0.116 197.3)",
+          "oklch(51% 0.141 197.3)",
+          "oklch(63% 0.141 197.3)",
+          "oklch(75% 0.116 197.3)",
+          "oklch(86% 0.073 197.3)",
+          "oklch(95% 0.031 197.3)"
+        ]
+      },
+      "epic-light": {
+        "role": "secondary",
+        "displayName": "Diamond Frost",
+        "canonical": "oklch(92.7% 0.081 197.8)",
+        "tonalRamp": [
+          "oklch(16% 0.03 197.8)",
+          "oklch(27% 0.049 197.8)",
+          "oklch(39% 0.069 197.8)",
+          "oklch(51% 0.085 197.8)",
+          "oklch(63% 0.085 197.8)",
+          "oklch(75% 0.069 197.8)",
+          "oklch(86% 0.044 197.8)",
+          "oklch(95% 0.019 197.8)"
+        ]
+      },
+      "epic-pill-text": {
+        "role": "secondary",
+        "displayName": "Diamond Pill Ice",
+        "canonical": "oklch(98.4% 0.019 200.9)",
+        "tonalRamp": [
+          "oklch(16% 0.007 200.9)",
+          "oklch(27% 0.012 200.9)",
+          "oklch(39% 0.016 200.9)",
+          "oklch(51% 0.02 200.9)",
+          "oklch(63% 0.02 200.9)",
+          "oklch(75% 0.016 200.9)",
+          "oklch(86% 0.01 200.9)",
+          "oklch(95% 0.004 200.9)"
+        ]
+      },
+      "rare-bg": {
+        "role": "secondary",
+        "displayName": "Deep Emerald Forest",
+        "canonical": "oklch(25.4% 0.043 161.6)",
+        "tonalRamp": [
+          "oklch(16% 0.016 161.6)",
+          "oklch(27% 0.026 161.6)",
+          "oklch(39% 0.037 161.6)",
+          "oklch(51% 0.045 161.6)",
+          "oklch(63% 0.045 161.6)",
+          "oklch(75% 0.037 161.6)",
+          "oklch(86% 0.023 161.6)",
+          "oklch(95% 0.01 161.6)"
+        ]
+      },
+      "rare-pill-bg": {
+        "role": "secondary",
+        "displayName": "Emerald Pill Green",
+        "canonical": "oklch(52.7% 0.137 150.1)",
+        "tonalRamp": [
+          "oklch(16% 0.05 150.1)",
+          "oklch(27% 0.083 150.1)",
+          "oklch(39% 0.118 150.1)",
+          "oklch(51% 0.144 150.1)",
+          "oklch(63% 0.144 150.1)",
+          "oklch(75% 0.118 150.1)",
+          "oklch(86% 0.075 150.1)",
+          "oklch(95% 0.032 150.1)"
+        ]
+      },
+      "rare-accent": {
+        "role": "secondary",
+        "displayName": "Emerald Bright",
+        "canonical": "oklch(81.7% 0.217 149.5)",
+        "tonalRamp": [
+          "oklch(16% 0.08 149.5)",
+          "oklch(27% 0.132 149.5)",
+          "oklch(39% 0.186 149.5)",
+          "oklch(51% 0.227 149.5)",
+          "oklch(63% 0.227 149.5)",
+          "oklch(75% 0.186 149.5)",
+          "oklch(86% 0.118 149.5)",
+          "oklch(95% 0.05 149.5)"
+        ]
+      },
+      "rare-light": {
+        "role": "secondary",
+        "displayName": "Emerald Mint",
+        "canonical": "oklch(92.5% 0.081 156)",
+        "tonalRamp": [
+          "oklch(16% 0.03 156)",
+          "oklch(27% 0.049 156)",
+          "oklch(39% 0.069 156)",
+          "oklch(51% 0.085 156)",
+          "oklch(63% 0.085 156)",
+          "oklch(75% 0.069 156)",
+          "oklch(86% 0.044 156)",
+          "oklch(95% 0.019 156)"
+        ]
+      },
+      "rare-pill-text": {
+        "role": "secondary",
+        "displayName": "Emerald Pill Dew",
+        "canonical": "oklch(98.2% 0.018 155.8)",
+        "tonalRamp": [
+          "oklch(16% 0.007 155.8)",
+          "oklch(27% 0.011 155.8)",
+          "oklch(39% 0.016 155.8)",
+          "oklch(51% 0.019 155.8)",
+          "oklch(63% 0.019 155.8)",
+          "oklch(75% 0.016 155.8)",
+          "oklch(86% 0.01 155.8)",
+          "oklch(95% 0.004 155.8)"
+        ]
+      },
+      "common-bg": {
+        "role": "secondary",
+        "displayName": "Oak Chest Shadow",
+        "canonical": "oklch(23.1% 0.026 55.7)",
+        "tonalRamp": [
+          "oklch(16% 0.01 55.7)",
+          "oklch(27% 0.016 55.7)",
+          "oklch(39% 0.023 55.7)",
+          "oklch(51% 0.028 55.7)",
+          "oklch(63% 0.028 55.7)",
+          "oklch(75% 0.023 55.7)",
+          "oklch(86% 0.014 55.7)",
+          "oklch(95% 0.006 55.7)"
+        ]
+      },
+      "common-pill-bg": {
+        "role": "secondary",
+        "displayName": "Oak Pill Bark",
+        "canonical": "oklch(45.9% 0.087 57.3)",
+        "tonalRamp": [
+          "oklch(16% 0.032 57.3)",
+          "oklch(27% 0.053 57.3)",
+          "oklch(39% 0.075 57.3)",
+          "oklch(51% 0.092 57.3)",
+          "oklch(63% 0.092 57.3)",
+          "oklch(75% 0.075 57.3)",
+          "oklch(86% 0.048 57.3)",
+          "oklch(95% 0.02 57.3)"
+        ]
+      },
+      "common-accent": {
+        "role": "secondary",
+        "displayName": "Oak Chest Timber",
+        "canonical": "oklch(68.2% 0.113 64.3)",
+        "tonalRamp": [
+          "oklch(16% 0.041 64.3)",
+          "oklch(27% 0.069 64.3)",
+          "oklch(39% 0.097 64.3)",
+          "oklch(51% 0.119 64.3)",
+          "oklch(63% 0.119 64.3)",
+          "oklch(75% 0.097 64.3)",
+          "oklch(86% 0.062 64.3)",
+          "oklch(95% 0.026 64.3)"
+        ]
+      },
+      "common-light": {
+        "role": "secondary",
+        "displayName": "Warm Oak Cream",
+        "canonical": "oklch(93.6% 0.047 74.5)",
+        "tonalRamp": [
+          "oklch(16% 0.017 74.5)",
+          "oklch(27% 0.029 74.5)",
+          "oklch(39% 0.04 74.5)",
+          "oklch(51% 0.049 74.5)",
+          "oklch(63% 0.049 74.5)",
+          "oklch(75% 0.04 74.5)",
+          "oklch(86% 0.026 74.5)",
+          "oklch(95% 0.011 74.5)"
+        ]
+      },
+      "xp-green": {
+        "role": "tertiary",
+        "displayName": "Minecraft XP Green",
+        "canonical": "oklch(88% 0.252 143.1)",
+        "tonalRamp": [
+          "oklch(16% 0.093 143.1)",
+          "oklch(27% 0.154 143.1)",
+          "oklch(39% 0.217 143.1)",
+          "oklch(51% 0.265 143.1)",
+          "oklch(63% 0.265 143.1)",
+          "oklch(75% 0.217 143.1)",
+          "oklch(86% 0.138 143.1)",
+          "oklch(95% 0.058 143.1)"
+        ]
+      },
+      "xp-deep": {
+        "role": "tertiary",
+        "displayName": "XP Forest Shade",
+        "canonical": "oklch(64% 0.188 145.1)",
+        "tonalRamp": [
+          "oklch(16% 0.069 145.1)",
+          "oklch(27% 0.114 145.1)",
+          "oklch(39% 0.162 145.1)",
+          "oklch(51% 0.197 145.1)",
+          "oklch(63% 0.197 145.1)",
+          "oklch(75% 0.162 145.1)",
+          "oklch(86% 0.103 145.1)",
+          "oklch(95% 0.043 145.1)"
+        ]
+      },
+      "action-primary": {
+        "role": "tertiary",
+        "displayName": "Confirm Emerald",
+        "canonical": "oklch(44.8% 0.108 151.3)",
+        "tonalRamp": [
+          "oklch(16% 0.04 151.3)",
+          "oklch(27% 0.066 151.3)",
+          "oklch(39% 0.093 151.3)",
+          "oklch(51% 0.114 151.3)",
+          "oklch(63% 0.114 151.3)",
+          "oklch(75% 0.093 151.3)",
+          "oklch(86% 0.059 151.3)",
+          "oklch(95% 0.025 151.3)"
+        ]
+      },
+      "action-primary-hover": {
+        "role": "tertiary",
+        "displayName": "Confirm Emerald Hover",
+        "canonical": "oklch(52.7% 0.137 150.1)",
+        "tonalRamp": [
+          "oklch(16% 0.05 150.1)",
+          "oklch(27% 0.083 150.1)",
+          "oklch(39% 0.118 150.1)",
+          "oklch(51% 0.144 150.1)",
+          "oklch(63% 0.144 150.1)",
+          "oklch(75% 0.118 150.1)",
+          "oklch(86% 0.075 150.1)",
+          "oklch(95% 0.032 150.1)"
+        ]
+      },
+      "action-gold-bg": {
+        "role": "tertiary",
+        "displayName": "Trophy Slate Gold",
+        "canonical": "oklch(26.2% 0.04 78.6)",
+        "tonalRamp": [
+          "oklch(16% 0.015 78.6)",
+          "oklch(27% 0.024 78.6)",
+          "oklch(39% 0.035 78.6)",
+          "oklch(51% 0.042 78.6)",
+          "oklch(63% 0.042 78.6)",
+          "oklch(75% 0.035 78.6)",
+          "oklch(86% 0.022 78.6)",
+          "oklch(95% 0.009 78.6)"
+        ]
+      },
+      "action-gold-hover": {
+        "role": "tertiary",
+        "displayName": "Trophy Slate Gold Hover",
+        "canonical": "oklch(32.8% 0.054 77.8)",
+        "tonalRamp": [
+          "oklch(16% 0.02 77.8)",
+          "oklch(27% 0.033 77.8)",
+          "oklch(39% 0.046 77.8)",
+          "oklch(51% 0.057 77.8)",
+          "oklch(63% 0.057 77.8)",
+          "oklch(75% 0.046 77.8)",
+          "oklch(86% 0.029 77.8)",
+          "oklch(95% 0.012 77.8)"
+        ]
+      },
+      "danger": {
+        "role": "tertiary",
+        "displayName": "Redstone Danger",
+        "canonical": "oklch(63.7% 0.208 25.3)",
+        "tonalRamp": [
+          "oklch(16% 0.076 25.3)",
+          "oklch(27% 0.127 25.3)",
+          "oklch(39% 0.179 25.3)",
+          "oklch(51% 0.218 25.3)",
+          "oklch(63% 0.218 25.3)",
+          "oklch(75% 0.179 25.3)",
+          "oklch(86% 0.113 25.3)",
+          "oklch(95% 0.048 25.3)"
+        ]
+      },
+      "danger-deep": {
+        "role": "tertiary",
+        "displayName": "Crimson Reset Fill",
+        "canonical": "oklch(44.4% 0.161 26.9)",
+        "tonalRamp": [
+          "oklch(16% 0.059 26.9)",
+          "oklch(27% 0.098 26.9)",
+          "oklch(39% 0.139 26.9)",
+          "oklch(51% 0.169 26.9)",
+          "oklch(63% 0.169 26.9)",
+          "oklch(75% 0.139 26.9)",
+          "oklch(86% 0.088 26.9)",
+          "oklch(95% 0.037 26.9)"
+        ]
+      },
+      "danger-hover": {
+        "role": "tertiary",
+        "displayName": "Crimson Reset Hover",
+        "canonical": "oklch(50.5% 0.191 27.5)",
+        "tonalRamp": [
+          "oklch(16% 0.07 27.5)",
+          "oklch(27% 0.116 27.5)",
+          "oklch(39% 0.164 27.5)",
+          "oklch(51% 0.2 27.5)",
+          "oklch(63% 0.2 27.5)",
+          "oklch(75% 0.164 27.5)",
+          "oklch(86% 0.104 27.5)",
+          "oklch(95% 0.044 27.5)"
+        ]
+      },
+      "sky-zenith": {
+        "role": "neutral",
+        "displayName": "Midnight Sky Zenith",
+        "canonical": "oklch(16.8% 0.04 265.7)",
+        "tonalRamp": [
+          "oklch(16% 0.015 265.7)",
+          "oklch(27% 0.024 265.7)",
+          "oklch(39% 0.034 265.7)",
+          "oklch(51% 0.041 265.7)",
+          "oklch(63% 0.041 265.7)",
+          "oklch(75% 0.034 265.7)",
+          "oklch(86% 0.022 265.7)",
+          "oklch(95% 0.009 265.7)"
+        ]
+      },
+      "sky-mid": {
+        "role": "neutral",
+        "displayName": "Midnight Sky Mid",
+        "canonical": "oklch(23.8% 0.064 264.3)",
+        "tonalRamp": [
+          "oklch(16% 0.024 264.3)",
+          "oklch(27% 0.039 264.3)",
+          "oklch(39% 0.055 264.3)",
+          "oklch(51% 0.068 264.3)",
+          "oklch(63% 0.068 264.3)",
+          "oklch(75% 0.055 264.3)",
+          "oklch(86% 0.035 264.3)",
+          "oklch(95% 0.015 264.3)"
+        ]
+      },
+      "sky-horizon": {
+        "role": "neutral",
+        "displayName": "Midnight Sky Horizon",
+        "canonical": "oklch(31.4% 0.083 263.2)",
+        "tonalRamp": [
+          "oklch(16% 0.031 263.2)",
+          "oklch(27% 0.051 263.2)",
+          "oklch(39% 0.072 263.2)",
+          "oklch(51% 0.087 263.2)",
+          "oklch(63% 0.087 263.2)",
+          "oklch(75% 0.072 263.2)",
+          "oklch(86% 0.045 263.2)",
+          "oklch(95% 0.019 263.2)"
+        ]
+      },
+      "obsidian-ink": {
+        "role": "neutral",
+        "displayName": "Obsidian Ink",
+        "canonical": "oklch(16% 0.015 272.2)",
+        "tonalRamp": [
+          "oklch(16% 0.006 272.2)",
+          "oklch(27% 0.009 272.2)",
+          "oklch(39% 0.013 272.2)",
+          "oklch(51% 0.016 272.2)",
+          "oklch(63% 0.016 272.2)",
+          "oklch(75% 0.013 272.2)",
+          "oklch(86% 0.008 272.2)",
+          "oklch(95% 0.004 272.2)"
+        ]
+      },
+      "stone-deep": {
+        "role": "neutral",
+        "displayName": "Deep Stone",
+        "canonical": "oklch(21.1% 0.02 271.6)",
+        "tonalRamp": [
+          "oklch(16% 0.007 271.6)",
+          "oklch(27% 0.012 271.6)",
+          "oklch(39% 0.018 271.6)",
+          "oklch(51% 0.021 271.6)",
+          "oklch(63% 0.021 271.6)",
+          "oklch(75% 0.018 271.6)",
+          "oklch(86% 0.011 271.6)",
+          "oklch(95% 0.005 271.6)"
+        ]
+      },
+      "stone-panel": {
+        "role": "neutral",
+        "displayName": "Stone Panel",
+        "canonical": "oklch(27.1% 0.027 272.1)",
+        "tonalRamp": [
+          "oklch(16% 0.01 272.1)",
+          "oklch(27% 0.016 272.1)",
+          "oklch(39% 0.023 272.1)",
+          "oklch(51% 0.028 272.1)",
+          "oklch(63% 0.028 272.1)",
+          "oklch(75% 0.023 272.1)",
+          "oklch(86% 0.015 272.1)",
+          "oklch(95% 0.006 272.1)"
+        ]
+      },
+      "stone-slot": {
+        "role": "neutral",
+        "displayName": "Stone Slot",
+        "canonical": "oklch(31.6% 0.031 271.8)",
+        "tonalRamp": [
+          "oklch(16% 0.012 271.8)",
+          "oklch(27% 0.019 271.8)",
+          "oklch(39% 0.027 271.8)",
+          "oklch(51% 0.033 271.8)",
+          "oklch(63% 0.033 271.8)",
+          "oklch(75% 0.027 271.8)",
+          "oklch(86% 0.017 271.8)",
+          "oklch(95% 0.007 271.8)"
+        ]
+      },
+      "stone-slot-hover": {
+        "role": "neutral",
+        "displayName": "Stone Slot Hover",
+        "canonical": "oklch(39.1% 0.042 271.8)",
+        "tonalRamp": [
+          "oklch(16% 0.015 271.8)",
+          "oklch(27% 0.026 271.8)",
+          "oklch(39% 0.036 271.8)",
+          "oklch(51% 0.044 271.8)",
+          "oklch(63% 0.044 271.8)",
+          "oklch(75% 0.036 271.8)",
+          "oklch(86% 0.023 271.8)",
+          "oklch(95% 0.01 271.8)"
+        ]
+      },
+      "stone-light": {
+        "role": "neutral",
+        "displayName": "Stone Rim",
+        "canonical": "oklch(43.8% 0.039 271.5)",
+        "tonalRamp": [
+          "oklch(16% 0.014 271.5)",
+          "oklch(27% 0.024 271.5)",
+          "oklch(39% 0.034 271.5)",
+          "oklch(51% 0.041 271.5)",
+          "oklch(63% 0.041 271.5)",
+          "oklch(75% 0.034 271.5)",
+          "oklch(86% 0.021 271.5)",
+          "oklch(95% 0.009 271.5)"
+        ]
+      },
+      "stone-highlight": {
+        "role": "neutral",
+        "displayName": "Stone Highlight",
+        "canonical": "oklch(57.2% 0.046 271.4)",
+        "tonalRamp": [
+          "oklch(16% 0.017 271.4)",
+          "oklch(27% 0.028 271.4)",
+          "oklch(39% 0.04 271.4)",
+          "oklch(51% 0.048 271.4)",
+          "oklch(63% 0.048 271.4)",
+          "oklch(75% 0.04 271.4)",
+          "oklch(86% 0.025 271.4)",
+          "oklch(95% 0.011 271.4)"
+        ]
+      },
+      "ground-snow": {
+        "role": "neutral",
+        "displayName": "Snow Cap White",
+        "canonical": "oklch(97.7% 0.011 252.1)",
+        "tonalRamp": [
+          "oklch(16% 0.004 252.1)",
+          "oklch(27% 0.007 252.1)",
+          "oklch(39% 0.01 252.1)",
+          "oklch(51% 0.012 252.1)",
+          "oklch(63% 0.012 252.1)",
+          "oklch(75% 0.01 252.1)",
+          "oklch(86% 0.006 252.1)",
+          "oklch(95% 0.003 252.1)"
+        ]
+      },
+      "ground-dirt": {
+        "role": "neutral",
+        "displayName": "Voxel Dirt Earth",
+        "canonical": "oklch(43% 0.066 57)",
+        "tonalRamp": [
+          "oklch(16% 0.024 57)",
+          "oklch(27% 0.04 57)",
+          "oklch(39% 0.057 57)",
+          "oklch(51% 0.069 57)",
+          "oklch(63% 0.069 57)",
+          "oklch(75% 0.057 57)",
+          "oklch(86% 0.036 57)",
+          "oklch(95% 0.015 57)"
+        ]
+      },
+      "text-primary": {
+        "role": "neutral",
+        "displayName": "Snow White Ink",
+        "canonical": "oklch(98.4% 0.003 247.9)",
+        "tonalRamp": [
+          "oklch(16% 0.001 247.9)",
+          "oklch(27% 0.002 247.9)",
+          "oklch(39% 0.003 247.9)",
+          "oklch(51% 0.003 247.9)",
+          "oklch(63% 0.003 247.9)",
+          "oklch(75% 0.003 247.9)",
+          "oklch(86% 0.002 247.9)",
+          "oklch(95% 0.001 247.9)"
+        ]
+      },
+      "text-secondary": {
+        "role": "neutral",
+        "displayName": "Silver Slate Ink",
+        "canonical": "oklch(86.9% 0.02 252.9)",
+        "tonalRamp": [
+          "oklch(16% 0.007 252.9)",
+          "oklch(27% 0.012 252.9)",
+          "oklch(39% 0.017 252.9)",
+          "oklch(51% 0.021 252.9)",
+          "oklch(63% 0.021 252.9)",
+          "oklch(75% 0.017 252.9)",
+          "oklch(86% 0.011 252.9)",
+          "oklch(95% 0.005 252.9)"
+        ]
+      },
+      "text-muted": {
+        "role": "neutral",
+        "displayName": "Muted Slate Ink",
+        "canonical": "oklch(71.1% 0.035 256.8)",
+        "tonalRamp": [
+          "oklch(16% 0.013 256.8)",
+          "oklch(27% 0.021 256.8)",
+          "oklch(39% 0.03 256.8)",
+          "oklch(51% 0.037 256.8)",
+          "oklch(63% 0.037 256.8)",
+          "oklch(75% 0.03 256.8)",
+          "oklch(86% 0.019 256.8)",
+          "oklch(95% 0.008 256.8)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display Pixel Numerals",
+        "purpose": "Unopened Treasure Chest numbers (1–21) seated below the lock clasp with 8-direction dark brown outline for 10-meter classroom projection."
+      },
+      "headline": {
+        "displayName": "Reveal Hero Headline",
+        "purpose": "Large Thai reward titles centered inside the Reveal Modal across all four rarity tiers."
+      },
+      "title": {
+        "displayName": "HUD & Dialog Title",
+        "purpose": "Top HUD board heading and Settings/Summary/Reset modal header bars in Festival Stage Gold."
+      },
+      "body": {
+        "displayName": "Thai Body & Blessings",
+        "purpose": "Natural playful Thai blessings (max 34ch), confirmation copy, table cells, and editable form inputs."
+      },
+      "label": {
+        "displayName": "Pixel UI Counters & Pills",
+        "purpose": "Live tabular Hotbar prize tallies, XP remaining counts, standalone rarity tier pills, and mini-grid numbers."
+      }
+    },
+    "shadows": [
+      {
+        "name": "ambient-stage",
+        "value": "0 10px 26px rgba(4, 8, 20, 0.55)",
+        "purpose": "Deep atmospheric grounding behind the Hotbar tray, unopened Treasure Chests, and floating toast alerts."
+      },
+      {
+        "name": "modal-overlay",
+        "value": "0 24px 64px rgba(3, 6, 16, 0.82)",
+        "purpose": "Heavy elevation lift anchoring Reveal, Settings, Reset, and Summary dialogs above the dimmed scrim."
+      },
+      {
+        "name": "bevel-stone-raised",
+        "value": "inset 2px 2px 0 #6e7794, inset -2px -2px 0 #151822",
+        "purpose": "Default directional 3D voxel relief for raised stone toolbar buttons and brand emblems."
+      },
+      {
+        "name": "bevel-slot-recessed",
+        "value": "inset 2px 2px 0 #151822, inset -2px -2px 0 #4a5168",
+        "purpose": "Inverted bevel polarity for carved Hotbar slots, pressed button states, and recessed wells."
+      },
+      {
+        "name": "bevel-gold-chest",
+        "value": "inset 4px 4px 0 #ffe985, inset -4px -4px 0 #8a510b, inset 0 0 0 7px rgba(138, 81, 11, 0.24), 0 10px 26px rgba(4, 8, 20, 0.55)",
+        "purpose": "Multi-layer golden timber cube relief on every unopened Treasure Chest tile."
+      },
+      {
+        "name": "bevel-chest-lid",
+        "value": "inset 4px 4px 0 rgba(255, 250, 205, 0.55), inset -4px 0 0 rgba(138, 81, 11, 0.45), 0 2px 0 rgba(255, 232, 133, 0.35)",
+        "purpose": "Upper lid lip bevel separating the top 27% Treasure Chest lid from the golden plank body."
+      },
+      {
+        "name": "bevel-input-well",
+        "value": "inset 2px 2px 0 rgba(0, 0, 0, 0.65)",
+        "purpose": "Carved obsidian inset shading inside winner-name and settings text inputs."
+      },
+      {
+        "name": "wireframe-selection",
+        "value": "0 0 0 2px rgba(255, 255, 255, 0.9)",
+        "purpose": "High-contrast white outer halo paired with 4px Obsidian Ink border on hovered or focused unopened chests."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-snap",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Crisp arcade snap easing for XP bar drains, modal panel entrances, and toast reveals."
+      },
+      {
+        "name": "dur-fast",
+        "value": "140ms",
+        "purpose": "Immediate hover and press feedback on stone toolbar buttons and Treasure Chest surfaces."
+      },
+      {
+        "name": "dur-med",
+        "value": "260ms",
+        "purpose": "Modal scale/fade transitions, XP bar fill width changes, and Hotbar depleted transitions."
+      },
+      {
+        "name": "dur-break",
+        "value": "480ms",
+        "purpose": "Three-stage stepped block-cracking suspense window (0ms, 140ms, 280ms; 120ms under prefers-reduced-motion) before reveal eruption."
+      },
+      {
+        "name": "chest-glint",
+        "value": "chestGlint 5.6s ease-in-out infinite",
+        "purpose": "Column-staggered (0.65s per column) diagonal champagne sheen sweeping across unopened Golden Treasure Chests."
+      },
+      {
+        "name": "legendary-slot-pulse",
+        "value": "legendarySlotPulse 2.8s ease-in-out infinite",
+        "purpose": "Subtle border pulse between Festival Stage Gold (#facc15) and Enchanted Amethyst (#c084fc) on the unclaimed Legendary Hotbar slot."
+      },
+      {
+        "name": "block-wiggle",
+        "value": "mcBlockWiggle 0.42s ease-in-out infinite",
+        "purpose": "Playful inner-surface tilt (-1.4deg to 1.4deg) on hovered unopened Treasure Chests with stationary hitbox."
+      },
+      {
+        "name": "block-break-shake",
+        "value": "mcBlockBreakShake 0.11s linear infinite",
+        "purpose": "Rapid mining vibration on the inner chest surface while cracks progress across a clicked block."
+      },
+      {
+        "name": "enchanted-glint",
+        "value": "enchantedGlint 3s ease-in-out infinite",
+        "purpose": "Diagonal purple-gold metallic sheen sweeping across the Legendary Reveal Modal."
+      },
+      {
+        "name": "reveal-float",
+        "value": "revealFloat 2.4s ease-in-out infinite",
+        "purpose": "Gentle 6px vertical hover bob on the framed reward icon inside Reveal Modals."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet-hud",
+        "value": "1120px"
+      },
+      {
+        "name": "settings-stack",
+        "value": "820px"
+      },
+      {
+        "name": "mobile-grid",
+        "value": "720px"
+      },
+      {
+        "name": "compact-hud",
+        "value": "560px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Confirm Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "High-contrast emerald bevelled arcade switch for advancing after a box reveal or saving teacher settings.",
+      "html": "<button type=\"button\" class=\"ds-btn-primary\">เปิดกล่องต่อไป</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 28px; background: #166534; color: var(--color-text-primary, #f8fafc); border: 3px solid var(--color-obsidian-ink, #0b0d14); border-radius: var(--radius-none, 0px); box-shadow: inset 2px 2px 0 #4ade80, inset -2px -2px 0 #0d3f20; font-family: var(--font-thai, 'Chakra Petch', sans-serif); font-size: 1.05rem; font-weight: 700; line-height: 1; cursor: pointer; transition: background-color var(--dur-fast, 140ms) ease, transform var(--dur-fast, 140ms) ease; } .ds-btn-primary:hover { background: #15803d; } .ds-btn-primary:active { transform: translateY(1px); box-shadow: inset 2px 2px 0 #0d3f20, inset -2px -2px 0 #4ade80; } .ds-btn-primary:focus-visible { outline: 3px solid var(--color-legendary-gold, #facc15); outline-offset: 2px; }"
+    },
+    {
+      "name": "Stone Toolbar Button",
+      "kind": "button",
+      "refersTo": "button-stone",
+      "description": "Default bevelled stone control button for Mute, Fullscreen, Settings, and secondary modal actions.",
+      "html": "<button type=\"button\" class=\"ds-btn-stone\"><svg class=\"ds-icon\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><rect x=\"7\" y=\"1\" width=\"2\" height=\"2\" fill=\"currentColor\"/><rect x=\"7\" y=\"13\" width=\"2\" height=\"2\" fill=\"currentColor\"/><rect x=\"1\" y=\"7\" width=\"2\" height=\"2\" fill=\"currentColor\"/><rect x=\"13\" y=\"7\" width=\"2\" height=\"2\" fill=\"currentColor\"/><rect x=\"3\" y=\"3\" width=\"2\" height=\"2\" fill=\"currentColor\"/><rect x=\"11\" y=\"3\" width=\"2\" height=\"2\" fill=\"currentColor\"/><rect x=\"3\" y=\"11\" width=\"2\" height=\"2\" fill=\"currentColor\"/><rect x=\"11\" y=\"11\" width=\"2\" height=\"2\" fill=\"currentColor\"/><rect x=\"4\" y=\"4\" width=\"8\" height=\"8\" fill=\"currentColor\"/><rect x=\"6\" y=\"6\" width=\"4\" height=\"4\" fill=\"#1F2433\"/></svg><span>ตั้งค่า</span></button>",
+      "css": ".ds-btn-stone { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 0 14px; background: var(--color-stone-slot, #2c3142); color: var(--color-text-primary, #f8fafc); border: 3px solid var(--color-obsidian-ink, #0b0d14); border-radius: var(--radius-none, 0px); box-shadow: inset 2px 2px 0 var(--color-stone-highlight, #6e7794), inset -2px -2px 0 var(--color-stone-deep, #151822); font-family: var(--font-thai, 'Chakra Petch', sans-serif); font-size: 0.92rem; font-weight: 600; line-height: 1; cursor: pointer; transition: background-color var(--dur-fast, 140ms) ease, transform var(--dur-fast, 140ms) ease; } .ds-btn-stone .ds-icon { width: 18px; height: 18px; flex-shrink: 0; image-rendering: pixelated; } .ds-btn-stone:hover { background: #3d445c; box-shadow: inset 2px 2px 0 #8a94b8, inset -2px -2px 0 var(--color-stone-deep, #151822); } .ds-btn-stone:active { transform: translateY(1px); box-shadow: inset 2px 2px 0 var(--color-stone-deep, #151822), inset -2px -2px 0 var(--color-stone-light, #4a5168); } .ds-btn-stone:focus-visible { outline: 3px solid var(--color-legendary-gold, #facc15); outline-offset: 2px; }"
+    },
+    {
+      "name": "Danger Reset Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Crimson destructive switch reserved exclusively for resetting and reshuffling all 21 boxes.",
+      "html": "<button type=\"button\" class=\"ds-btn-danger\"><svg class=\"ds-icon\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><rect x=\"4\" y=\"2\" width=\"7\" height=\"2\" fill=\"currentColor\"/><rect x=\"2\" y=\"4\" width=\"2\" height=\"4\" fill=\"currentColor\"/><rect x=\"11\" y=\"3\" width=\"2\" height=\"2\" fill=\"currentColor\"/><rect x=\"10\" y=\"1\" width=\"2\" height=\"2\" fill=\"currentColor\"/><rect x=\"12\" y=\"5\" width=\"2\" height=\"2\" fill=\"currentColor\"/><rect x=\"12\" y=\"8\" width=\"2\" height=\"4\" fill=\"currentColor\"/><rect x=\"5\" y=\"12\" width=\"7\" height=\"2\" fill=\"currentColor\"/><rect x=\"3\" y=\"11\" width=\"2\" height=\"2\" fill=\"currentColor\"/><rect x=\"4\" y=\"13\" width=\"2\" height=\"2\" fill=\"currentColor\"/><rect x=\"2\" y=\"9\" width=\"2\" height=\"2\" fill=\"currentColor\"/></svg><span>สุ่มใหม่เลย</span></button>",
+      "css": ".ds-btn-danger { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 0 14px; background: var(--color-danger-deep, #991b1b); color: var(--color-text-primary, #f8fafc); border: 3px solid var(--color-obsidian-ink, #0b0d14); border-radius: var(--radius-none, 0px); box-shadow: inset 2px 2px 0 #f87171, inset -2px -2px 0 #5b0e0e; font-family: var(--font-thai, 'Chakra Petch', sans-serif); font-size: 0.92rem; font-weight: 600; line-height: 1; cursor: pointer; transition: background-color var(--dur-fast, 140ms) ease, transform var(--dur-fast, 140ms) ease; } .ds-btn-danger .ds-icon { width: 18px; height: 18px; flex-shrink: 0; image-rendering: pixelated; } .ds-btn-danger:hover { background: #b91c1c; } .ds-btn-danger:active { transform: translateY(1px); box-shadow: inset 2px 2px 0 #5b0e0e, inset -2px -2px 0 #f87171; } .ds-btn-danger:focus-visible { outline: 3px solid var(--color-legendary-gold, #facc15); outline-offset: 2px; }"
+    },
+    {
+      "name": "Hotbar Prize Slot",
+      "kind": "nav",
+      "refersTo": "hotbar-slot",
+      "description": "Recessed Minecraft Hotbar tracker displaying live major-prize counts with a gentle gold-amethyst pulse on the unclaimed Legendary slot.",
+      "html": "<div class=\"ds-hotbar\"><div class=\"ds-hotbar-slot ds-hotbar-slot--legendary\" tabindex=\"0\"><svg class=\"ds-hotbar-icon\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><rect x=\"7\" y=\"0\" width=\"2\" height=\"2\" fill=\"#FDE047\"/><rect x=\"6\" y=\"2\" width=\"4\" height=\"1\" fill=\"#FACC15\"/><rect x=\"2\" y=\"2\" width=\"1\" height=\"1\" fill=\"#E879F9\"/><rect x=\"13\" y=\"2\" width=\"1\" height=\"1\" fill=\"#E879F9\"/><rect x=\"4\" y=\"3\" width=\"8\" height=\"1\" fill=\"#1E102E\"/><rect x=\"3\" y=\"4\" width=\"1\" height=\"2\" fill=\"#1E102E\"/><rect x=\"12\" y=\"4\" width=\"1\" height=\"2\" fill=\"#1E102E\"/><rect x=\"2\" y=\"6\" width=\"1\" height=\"4\" fill=\"#1E102E\"/><rect x=\"13\" y=\"6\" width=\"1\" height=\"4\" fill=\"#1E102E\"/><rect x=\"3\" y=\"10\" width=\"1\" height=\"2\" fill=\"#1E102E\"/><rect x=\"12\" y=\"10\" width=\"1\" height=\"2\" fill=\"#1E102E\"/><rect x=\"4\" y=\"12\" width=\"2\" height=\"1\" fill=\"#1E102E\"/><rect x=\"10\" y=\"12\" width=\"2\" height=\"1\" fill=\"#1E102E\"/><rect x=\"6\" y=\"13\" width=\"4\" height=\"1\" fill=\"#1E102E\"/><rect x=\"4\" y=\"4\" width=\"8\" height=\"8\" fill=\"#6D28D9\"/><rect x=\"3\" y=\"6\" width=\"10\" height=\"4\" fill=\"#7E22CE\"/><rect x=\"5\" y=\"4\" width=\"6\" height=\"2\" fill=\"#C084FC\"/><rect x=\"4\" y=\"6\" width=\"3\" height=\"2\" fill=\"#F0ABFC\"/><rect x=\"5\" y=\"5\" width=\"2\" height=\"2\" fill=\"#FFFFFF\"/><rect x=\"7\" y=\"6\" width=\"4\" height=\"4\" fill=\"#A855F7\"/><rect x=\"6\" y=\"7\" width=\"4\" height=\"2\" fill=\"#FACC15\"/><rect x=\"7\" y=\"6\" width=\"2\" height=\"4\" fill=\"#FDE047\"/><rect x=\"7\" y=\"7\" width=\"2\" height=\"2\" fill=\"#FEF9C3\"/><rect x=\"9\" y=\"10\" width=\"3\" height=\"2\" fill=\"#4C1D95\"/><rect x=\"6\" y=\"12\" width=\"4\" height=\"1\" fill=\"#581C87\"/></svg><div class=\"ds-hotbar-info\"><span class=\"ds-hotbar-name\">ครูบิวพิเศษ</span><span class=\"ds-hotbar-count\">1 / 1</span></div></div><div class=\"ds-hotbar-slot ds-hotbar-slot--epic\" tabindex=\"0\"><svg class=\"ds-hotbar-icon\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><rect x=\"5\" y=\"2\" width=\"6\" height=\"1\" fill=\"#0B3E47\"/><rect x=\"3\" y=\"3\" width=\"2\" height=\"1\" fill=\"#0B3E47\"/><rect x=\"11\" y=\"3\" width=\"2\" height=\"1\" fill=\"#0B3E47\"/><rect x=\"2\" y=\"4\" width=\"1\" height=\"5\" fill=\"#0B3E47\"/><rect x=\"13\" y=\"4\" width=\"1\" height=\"5\" fill=\"#0B3E47\"/><rect x=\"3\" y=\"9\" width=\"1\" height=\"2\" fill=\"#0B3E47\"/><rect x=\"12\" y=\"9\" width=\"1\" height=\"2\" fill=\"#0B3E47\"/><rect x=\"4\" y=\"11\" width=\"2\" height=\"1\" fill=\"#0B3E47\"/><rect x=\"10\" y=\"11\" width=\"2\" height=\"1\" fill=\"#0B3E47\"/><rect x=\"6\" y=\"12\" width=\"4\" height=\"1\" fill=\"#0B3E47\"/><rect x=\"5\" y=\"3\" width=\"6\" height=\"1\" fill=\"#7CF6FA\"/><rect x=\"3\" y=\"4\" width=\"10\" height=\"5\" fill=\"#2DE2E6\"/><rect x=\"4\" y=\"9\" width=\"8\" height=\"2\" fill=\"#18B3BD\"/><rect x=\"6\" y=\"11\" width=\"4\" height=\"1\" fill=\"#108894\"/><rect x=\"4\" y=\"4\" width=\"3\" height=\"2\" fill=\"#BDFDFF\"/><rect x=\"5\" y=\"4\" width=\"2\" height=\"1\" fill=\"#FFFFFF\"/></svg><div class=\"ds-hotbar-info\"><span class=\"ds-hotbar-name\">ครูบิวปกติ</span><span class=\"ds-hotbar-count\">2 / 2</span></div></div></div>",
+      "css": ".ds-hotbar { display: inline-flex; align-items: stretch; gap: 4px; padding: 4px; background: var(--color-stone-panel, #222634); border: 3px solid var(--color-obsidian-ink, #0b0d14); border-radius: var(--radius-none, 0px); box-shadow: inset 2px 2px 0 var(--color-stone-light, #4a5168), inset -2px -2px 0 var(--color-stone-deep, #151822), var(--shadow-ambient, 0 10px 26px rgba(4, 8, 20, 0.55)); } .ds-hotbar-slot { display: flex; align-items: center; gap: 10px; padding: 8px 14px; background: var(--color-stone-slot, #2c3142); border: 2px solid var(--color-obsidian-ink, #0b0d14); box-shadow: inset 2px 2px 0 var(--color-stone-deep, #151822), inset -2px -2px 0 var(--color-stone-light, #4a5168); transition: filter var(--dur-fast, 140ms) ease, border-color var(--dur-med, 260ms) ease; } .ds-hotbar-slot--legendary { border-color: var(--color-legendary-gold, #facc15); background: linear-gradient(135deg, rgba(126, 34, 206, 0.42), var(--color-stone-slot, #2c3142)); animation: dsLegendaryPulse 2.8s ease-in-out infinite; } .ds-hotbar-slot--epic { border-color: rgba(45, 226, 230, 0.65); } .ds-hotbar-slot:hover { filter: brightness(1.12); } .ds-hotbar-slot:focus-visible { outline: 3px solid var(--color-legendary-gold, #facc15); outline-offset: 2px; } .ds-hotbar-icon { width: 28px; height: 28px; flex-shrink: 0; image-rendering: pixelated; } .ds-hotbar-info { display: flex; flex-direction: column; gap: 2px; } .ds-hotbar-name { font-family: var(--font-thai, 'Chakra Petch', sans-serif); font-size: 0.85rem; font-weight: 600; color: var(--color-text-secondary, #cbd5e1); line-height: 1.15; white-space: nowrap; } .ds-hotbar-count { font-family: var(--font-pixel-ui, 'Silkscreen', sans-serif); font-size: 1.05rem; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; } .ds-hotbar-slot--legendary .ds-hotbar-count { color: var(--color-legendary-gold, #facc15); } .ds-hotbar-slot--epic .ds-hotbar-count { color: var(--color-epic-accent, #2de2e6); } @keyframes dsLegendaryPulse { 0%, 100% { border-color: var(--color-legendary-gold, #facc15); } 50% { border-color: var(--color-legendary-accent, #c084fc); } }"
+    },
+    {
+      "name": "Golden Treasure Chest",
+      "kind": "custom",
+      "refersTo": "lucky-block",
+      "description": "Signature golden pixel treasure chest with raised bevelled lid, festive crimson ribbon, metallic lock clasp, staggered sheen, and Minecraft selection wireframe.",
+      "html": "<button type=\"button\" class=\"ds-chest\" aria-label=\"เปิดกล่องของขวัญหมายเลข 7\"><span class=\"ds-chest-surface\"><span class=\"ds-chest-lid\" aria-hidden=\"true\"></span><span class=\"ds-chest-clasp\" aria-hidden=\"true\"></span><span class=\"ds-chest-rivets\" aria-hidden=\"true\"></span><span class=\"ds-chest-num\">7</span></span></button>",
+      "css": ".ds-chest { position: relative; display: block; width: 140px; height: 140px; padding: 0; border: 0; background: transparent; cursor: pointer; } .ds-chest:focus-visible { outline: none; } .ds-chest:hover::after, .ds-chest:focus-visible::after { content: ''; position: absolute; inset: -4px; border: 4px solid var(--color-obsidian-ink, #0b0d14); box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.9); pointer-events: none; z-index: 4; } .ds-chest-surface { position: relative; width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; overflow: hidden; border: 3px solid var(--color-obsidian-ink, #0b0d14); border-radius: var(--radius-none, 0px); background-color: #e4a223; background-image: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' shape-rendering='crispEdges'%3E%3Crect width='32' height='32' fill='%23E4A223'/%3E%3Crect x='0' y='0' width='32' height='8' fill='%23EEB433' fill-opacity='0.48'/%3E%3Crect x='0' y='16' width='32' height='8' fill='%23D6931B' fill-opacity='0.34'/%3E%3Crect x='0' y='15' width='32' height='1' fill='%2399600E' fill-opacity='0.28'/%3E%3Crect x='0' y='31' width='32' height='1' fill='%2399600E' fill-opacity='0.28'/%3E%3Crect x='4' y='4' width='4' height='4' fill='%23FFE885' fill-opacity='0.28'/%3E%3Crect x='22' y='20' width='4' height='4' fill='%23A6660E' fill-opacity='0.24'/%3E%3C/svg%3E\"); background-size: 32px 32px; box-shadow: inset 4px 4px 0 #ffe985, inset -4px -4px 0 #8a510b, inset 0 0 0 7px rgba(138, 81, 11, 0.24), var(--shadow-ambient, 0 10px 26px rgba(4, 8, 20, 0.55)); transition: filter var(--dur-fast, 140ms) ease, transform var(--dur-fast, 140ms) var(--ease-snap, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-chest-surface::before { content: ''; position: absolute; inset: 0; background: linear-gradient(130deg, transparent 32%, rgba(255, 251, 214, 0.22) 48%, transparent 64%); opacity: 0; animation: dsChestGlint 5.6s ease-in-out infinite; pointer-events: none; z-index: 1; } .ds-chest-lid { position: absolute; top: 0; left: 0; right: 0; height: 27%; background: linear-gradient(180deg, #fae06c 0%, #f1bc38 78%, #d99b1e 100%); border-bottom: 3px solid #5a3206; box-shadow: inset 4px 4px 0 rgba(255, 250, 205, 0.55), inset -4px 0 0 rgba(138, 81, 11, 0.45), 0 2px 0 rgba(255, 232, 133, 0.35); pointer-events: none; z-index: 1; } .ds-chest-lid::before { content: ''; position: absolute; top: 0; bottom: 0; left: 50%; width: 22px; transform: translateX(-50%); background: linear-gradient(90deg, #991b1b 0 18%, #dc2626 18% 82%, #991b1b 82% 100%); opacity: 0.9; } .ds-chest-clasp { position: absolute; top: 20%; left: 50%; width: 18px; height: 20px; transform: translateX(-50%); background: linear-gradient(180deg, #fffbeb 0 28%, #facc15 28% 72%, #b45309 72% 100%); border: 2px solid #1a1006; box-shadow: 0 2px 0 rgba(26, 16, 6, 0.45); pointer-events: none; z-index: 2; } .ds-chest-clasp::after { content: ''; position: absolute; top: 46%; left: 50%; width: 4px; height: 5px; transform: translateX(-50%); background: #3b1d06; } .ds-chest-rivets { position: absolute; inset: 8px; pointer-events: none; z-index: 2; } .ds-chest-rivets::before, .ds-chest-rivets::after { content: ''; position: absolute; left: 0; right: 0; height: 6px; background: linear-gradient(90deg, var(--color-block-gold-edge, #4e2e06) 0 6px, transparent 6px calc(100% - 6px), var(--color-block-gold-edge, #4e2e06) calc(100% - 6px) 100%); opacity: 0.78; } .ds-chest-rivets::before { top: 0; } .ds-chest-rivets::after { bottom: 0; } .ds-chest-num { position: relative; z-index: 2; margin-top: 22px; font-family: var(--font-pixel, 'Press Start 2P', monospace); font-size: 2.2rem; line-height: 1; color: #ffffff; text-shadow: -2px -2px 0 #241303, 0 -2px 0 #241303, 2px -2px 0 #241303, -2px 0 0 #241303, 2px 0 0 #241303, -2px 2px 0 #241303, 0 2px 0 #241303, 2px 2px 0 #241303, 3px 4px 0 #160b02; font-variant-numeric: tabular-nums; } .ds-chest:hover .ds-chest-surface { filter: brightness(1.09); animation: dsWiggle 0.42s ease-in-out infinite; } .ds-chest:active .ds-chest-surface { transform: scale(0.96); } @keyframes dsWiggle { 0%, 100% { transform: translateY(-2px) rotate(0deg); } 25% { transform: translateY(-3px) rotate(-1.4deg); } 75% { transform: translateY(-3px) rotate(1.4deg); } } @keyframes dsChestGlint { 0%, 72%, 100% { opacity: 0; } 84% { opacity: 1; } }"
+    },
+    {
+      "name": "Reveal Modal Card (Legendary)",
+      "kind": "card",
+      "refersTo": "reveal-card-legendary",
+      "description": "Enchanted purple-gold showcase chamber with 12px voxel corner brackets, diagonal shimmer aura, radial icon frame, and natural Thai celebration copy.",
+      "html": "<article class=\"ds-reveal-card\" tabindex=\"0\"><span class=\"ds-reveal-corners\" aria-hidden=\"true\"></span><div class=\"ds-reveal-inner\"><div class=\"ds-reveal-icon\"><svg viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><rect x=\"7\" y=\"0\" width=\"2\" height=\"2\" fill=\"#FDE047\"/><rect x=\"6\" y=\"2\" width=\"4\" height=\"1\" fill=\"#FACC15\"/><rect x=\"2\" y=\"2\" width=\"1\" height=\"1\" fill=\"#E879F9\"/><rect x=\"13\" y=\"2\" width=\"1\" height=\"1\" fill=\"#E879F9\"/><rect x=\"4\" y=\"3\" width=\"8\" height=\"1\" fill=\"#1E102E\"/><rect x=\"3\" y=\"4\" width=\"1\" height=\"2\" fill=\"#1E102E\"/><rect x=\"12\" y=\"4\" width=\"1\" height=\"2\" fill=\"#1E102E\"/><rect x=\"2\" y=\"6\" width=\"1\" height=\"4\" fill=\"#1E102E\"/><rect x=\"13\" y=\"6\" width=\"1\" height=\"4\" fill=\"#1E102E\"/><rect x=\"3\" y=\"10\" width=\"1\" height=\"2\" fill=\"#1E102E\"/><rect x=\"12\" y=\"10\" width=\"1\" height=\"2\" fill=\"#1E102E\"/><rect x=\"4\" y=\"12\" width=\"2\" height=\"1\" fill=\"#1E102E\"/><rect x=\"10\" y=\"12\" width=\"2\" height=\"1\" fill=\"#1E102E\"/><rect x=\"6\" y=\"13\" width=\"4\" height=\"1\" fill=\"#1E102E\"/><rect x=\"4\" y=\"4\" width=\"8\" height=\"8\" fill=\"#6D28D9\"/><rect x=\"3\" y=\"6\" width=\"10\" height=\"4\" fill=\"#7E22CE\"/><rect x=\"5\" y=\"4\" width=\"6\" height=\"2\" fill=\"#C084FC\"/><rect x=\"4\" y=\"6\" width=\"3\" height=\"2\" fill=\"#F0ABFC\"/><rect x=\"5\" y=\"5\" width=\"2\" height=\"2\" fill=\"#FFFFFF\"/><rect x=\"7\" y=\"6\" width=\"4\" height=\"4\" fill=\"#A855F7\"/><rect x=\"6\" y=\"7\" width=\"4\" height=\"2\" fill=\"#FACC15\"/><rect x=\"7\" y=\"6\" width=\"2\" height=\"4\" fill=\"#FDE047\"/><rect x=\"7\" y=\"7\" width=\"2\" height=\"2\" fill=\"#FEF9C3\"/><rect x=\"9\" y=\"10\" width=\"3\" height=\"2\" fill=\"#4C1D95\"/><rect x=\"6\" y=\"12\" width=\"4\" height=\"1\" fill=\"#581C87\"/></svg></div><h3 class=\"ds-reveal-title\">รางวัลพิเศษจากครูบิว</h3><div class=\"ds-reveal-meta\"><span class=\"ds-reveal-chip\">กล่อง #7</span><span class=\"ds-reveal-chip ds-reveal-chip--legendary\">LEGENDARY • Enchanted Netherite</span></div><p class=\"ds-reveal-msg\">แตกแล้ว!! ดวงดีเกินต้าน ออกมารับของขวัญพิเศษจากครูบิวได้เลย!</p></div></article>",
+      "css": ".ds-reveal-card { position: relative; max-width: 500px; padding: 30px 34px; background: radial-gradient(circle at 50% 25%, #3b136e 0%, var(--color-legendary-bg, #1c0d35) 72%); border: 4px solid var(--color-legendary-gold, #facc15); border-radius: var(--radius-none, 0px); box-shadow: inset 4px 4px 0 rgba(250, 204, 21, 0.72), inset -4px -4px 0 rgba(126, 34, 206, 0.9), var(--shadow-modal, 0 24px 64px rgba(3, 6, 16, 0.82)); text-align: center; overflow: hidden; transition: transform var(--dur-med, 260ms) var(--ease-snap, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-reveal-card::before { content: ''; position: absolute; inset: 0; background: linear-gradient(125deg, transparent 20%, rgba(232, 121, 249, 0.24) 40%, rgba(250, 204, 21, 0.32) 50%, rgba(192, 132, 252, 0.22) 60%, transparent 80%); background-size: 240% 240%; animation: dsGlint 3s ease-in-out infinite; pointer-events: none; z-index: 0; } .ds-reveal-card:hover { transform: translateY(-2px); } .ds-reveal-card:focus-visible { outline: 3px solid var(--color-legendary-gold, #facc15); outline-offset: 2px; } .ds-reveal-corners { position: absolute; inset: 10px; color: var(--color-legendary-gold, #facc15); pointer-events: none; z-index: 1; } .ds-reveal-corners::before, .ds-reveal-corners::after { content: ''; position: absolute; left: 0; right: 0; height: 12px; background: linear-gradient(90deg, currentColor 0 12px, transparent 12px calc(100% - 12px), currentColor calc(100% - 12px) 100%); opacity: 0.45; } .ds-reveal-corners::before { top: 0; } .ds-reveal-corners::after { bottom: 0; } .ds-reveal-inner { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 14px; } .ds-reveal-icon { width: 96px; height: 96px; display: grid; place-items: center; background: radial-gradient(circle, rgba(168, 85, 247, 0.58) 0%, rgba(59, 19, 110, 0.72) 100%); border: 3px solid var(--color-legendary-gold, #facc15); box-shadow: inset 3px 3px 0 rgba(0, 0, 0, 0.65), inset -2px -2px 0 rgba(255, 255, 255, 0.14); animation: dsFloat 2.4s ease-in-out infinite; } .ds-reveal-icon svg { width: 78%; height: 78%; image-rendering: pixelated; } .ds-reveal-title { margin: 0; font-family: var(--font-thai, 'Chakra Petch', sans-serif); font-size: 1.9rem; font-weight: 700; line-height: 1.18; color: var(--color-legendary-gold, #facc15); text-shadow: 0 4px 0 rgba(11, 13, 20, 0.85); } .ds-reveal-meta { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; } .ds-reveal-chip { padding: 5px 12px; font-family: var(--font-pixel-ui, 'Silkscreen', sans-serif); font-size: 0.8rem; font-weight: 700; border: 2px solid var(--color-obsidian-ink, #0b0d14); background: rgba(11, 13, 20, 0.65); color: var(--color-text-primary, #f8fafc); font-variant-numeric: tabular-nums; } .ds-reveal-chip--legendary { background: var(--color-legendary-mid, #7e22ce); border-color: var(--color-legendary-gold, #facc15); color: var(--color-legendary-text, #fef3c7); } .ds-reveal-msg { margin: 0; max-width: 34ch; font-family: var(--font-thai, 'Chakra Petch', sans-serif); font-size: 1.15rem; font-weight: 600; line-height: 1.42; color: var(--color-text-primary, #f8fafc); } @keyframes dsGlint { 0%, 100% { background-position: 0% 50%; opacity: 0.72; } 50% { background-position: 100% 50%; opacity: 1; } } @keyframes dsFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }"
+    },
+    {
+      "name": "Winner Name Input",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Recessed Obsidian Ink text field for optional classroom winner logging and Settings reward customization.",
+      "html": "<div class=\"ds-input-wrap\"><label class=\"ds-input-label\" for=\"ds-winner-demo\">จดชื่อ / เลขที่คนได้รางวัล (ไม่ใส่ก็ได้)</label><input id=\"ds-winner-demo\" class=\"ds-input\" type=\"text\" placeholder=\"เช่น มิ้นต์ เลขที่ 14\" /></div>",
+      "css": ".ds-input-wrap { width: 100%; max-width: 380px; display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; background: rgba(11, 13, 20, 0.72); border: 2px solid rgba(255, 255, 255, 0.2); border-radius: var(--radius-none, 0px); } .ds-input-label { font-family: var(--font-thai, 'Chakra Petch', sans-serif); font-size: 0.92rem; font-weight: 600; color: var(--color-text-secondary, #cbd5e1); } .ds-input { width: 100%; padding: 10px 12px; background: var(--color-obsidian-ink, #0b0d14); color: var(--color-text-primary, #f8fafc); caret-color: var(--color-legendary-gold, #facc15); border: 2px solid var(--color-stone-light, #4a5168); border-radius: var(--radius-none, 0px); box-shadow: inset 2px 2px 0 rgba(0, 0, 0, 0.65); font-family: var(--font-thai, 'Chakra Petch', sans-serif); font-size: 1rem; font-weight: 600; transition: border-color var(--dur-fast, 140ms) ease; } .ds-input::placeholder { color: #8895b0; font-weight: 400; } .ds-input:hover { border-color: var(--color-stone-highlight, #6e7794); } .ds-input:focus-visible { border-color: var(--color-legendary-gold, #facc15); outline: 3px solid var(--color-legendary-gold, #facc15); outline-offset: 2px; }"
+    },
+    {
+      "name": "Rarity Tier Pill",
+      "kind": "chip",
+      "refersTo": "tier-pill-legendary",
+      "description": "Standalone orthogonal pixel badges distinguishing Legendary, Epic, Rare, and Common tiers across modals and summary tables.",
+      "html": "<div class=\"ds-pill-row\"><span class=\"ds-pill ds-pill--legendary\" tabindex=\"0\">LEGENDARY</span><span class=\"ds-pill ds-pill--epic\" tabindex=\"0\">EPIC</span><span class=\"ds-pill ds-pill--rare\" tabindex=\"0\">RARE</span><span class=\"ds-pill ds-pill--common\" tabindex=\"0\">COMMON</span></div>",
+      "css": ".ds-pill-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; } .ds-pill { display: inline-flex; align-items: center; padding: 5px 12px; font-family: var(--font-pixel-ui, 'Silkscreen', sans-serif); font-size: 0.85rem; font-weight: 700; line-height: 1.1; border: 2px solid var(--color-obsidian-ink, #0b0d14); border-radius: var(--radius-none, 0px); transition: transform var(--dur-fast, 140ms) ease, filter var(--dur-fast, 140ms) ease; } .ds-pill:hover { transform: translateY(-1px); filter: brightness(1.1); } .ds-pill:focus-visible { outline: 3px solid var(--color-legendary-gold, #facc15); outline-offset: 2px; } .ds-pill--legendary { background: var(--color-legendary-mid, #7e22ce); border-color: var(--color-legendary-gold, #facc15); color: var(--color-legendary-text, #fef3c7); } .ds-pill--epic { background: #0e7490; border-color: var(--color-epic-accent, #2de2e6); color: #ecfeff; } .ds-pill--rare { background: #15803d; border-color: var(--color-rare-accent, #2ce870); color: #f0fdf4; } .ds-pill--common { background: #7c4a21; border-color: var(--color-common-accent, #c98948); color: var(--color-common-light, #fde6c8); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Midnight Voxel Festival",
+    "overview": "This design system stages a live classroom New Year gift exchange as a crisp, projector-locked Minecraft night festival. Cool midnight-navy skies, square pixel moonlight, twinkling stars, falling pixel snow, and a snowy voxel treeline frame a centerpiece grid of 21 warm golden Treasure Chests—complete with raised bevelled lids, crimson New Year ribbon bands, and pixel lock clasps—that read effortlessly from the back row of a 1280×720 or 1920×1080 classroom screen. Rather than resembling a scrolling web dashboard or SaaS card grid, every pixel of the interface behaves like a tactile arcade artifact carved from stone, gold, and enchanted ore.\n\nVisual intensity is strictly rationed so classroom drama builds on cue. Utility controls and the top prize-tracking Hotbar wear quiet, bevelled dark stone surfaces (with only the unclaimed Legendary slot breathing gently in gold and amethyst), leaving full luminance and warm golden saturation to the unopened chests and escalating spectacle strictly by reward tier—from a quick Oak Chest chuckle to Diamond Cyan and Emerald XP shines, culminating in an Enchanted Netherite-Violet aura, voxel corner brackets, and fullscreen canvas pixel fireworks for the grand prize. Generic rounded pills, soft blurred card chrome, scrolling main boards, and system-emoji icon substitutes are explicitly rejected in favor of orthogonal `0px` voxel geometry and handcrafted 16×16 crisp-edge pixel SVG art.",
+    "keyCharacteristics": [
+      "Projector-first figure-ground separation pairing cool midnight-navy sky backdrops with high-luminance golden Treasure Chests and heavy dark pixel outlines.",
+      "Strictly orthogonal `0px` voxel geometry with directional light-and-shadow inner bevels rather than soft modern elevation cards.",
+      "Self-hosted bilingual typography combining 8-bit pixel numerals with geometric angular Thai letterforms built for 10-meter classroom legibility.",
+      "Four-tier rarity metal coding (Enchanted Violet/Gold, Diamond Cyan, Emerald Green, and Oak Brown) isolated exclusively to prize indicators and reveal celebrations.",
+      "Hardware-respecting motion choreography with stationary hover hitboxes, staggered golden chest sheen, `480ms` three-stage block-cracking suspense (`120ms` under reduced motion), and full `prefers-reduced-motion` safety."
+    ],
+    "rules": [
+      {
+        "name": "The Rarity Metal Isolation Rule",
+        "body": "Enchanted Violet, Diamond Cyan, Emerald Green, and Oak Chest Brown belong strictly to prize-tier indicators (Hotbar slots, opened blocks, tier pills, and Reveal Modals); utility chrome stays cold midnight stone so students spot big-prize rarity from 10 meters away before reading a word.",
+        "section": "colors"
+      },
+      {
+        "name": "The Warm Gold Focal Rule",
+        "body": "Bevelled golden Treasure Chests and crisp white outlined numerals dominate the center viewport against the cool midnight navy sky, anchoring immediate figure-ground contrast between playable tiles and surrounding HUD controls.",
+        "section": "colors"
+      },
+      {
+        "name": "The Obsidian Seam Rule",
+        "body": "Every interactive chest, button, Hotbar slot, input well, and dialog frame is wrapped in a solid Obsidian Ink (`#0b0d14`) outer border of 2px to 4px so voxel silhouettes stay razor-sharp on dim or low-contrast classroom projectors.",
+        "section": "colors"
+      },
+      {
+        "name": "The Pixel-for-Numbers, Angular-for-Thai Rule",
+        "body": "`Press Start 2P` and `Silkscreen` carry box numerals, fractions, and short English game badges only; all Thai reward headings, HUD titles, and humorous blessings use `Chakra Petch` (600–700) so Thai tone marks and stacked vowels never clip or blur from the back row.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Counter Rule",
+        "body": "Every live numeric display (remaining box count, Hotbar prize tallies, box numbers, and summary chips) enforces tabular numerals (`font-variant-numeric: tabular-nums`) so counters never shift horizontally as prizes are claimed.",
+        "section": "typography"
+      },
+      {
+        "name": "The Zero-Scroll Stage Lock Rule",
+        "body": "The main game viewport is strictly locked to `100dvh` with zero horizontal or vertical overflow; scrolling is permitted only inside utility modal bodies (Settings and Summary) when content exceeds `90dvh`.",
+        "section": "layout"
+      },
+      {
+        "name": "The Bevel Polarity Rule",
+        "body": "Raised interactive controls illuminate the top-left inner edge and shade the bottom-right inner edge; pressed buttons, recessed Hotbar wells, text inputs, and opened blocks invert that lighting so depth reads tactually without glossy gradients.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Stationary Hitbox Rule",
+        "body": "Hover wiggle and block-break shake animations transform only the inner chest surface while keeping the outer clickable container stationary, preventing edge-hover flicker during rapid live classroom selection.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Zero-Radius Voxel Rule",
+        "body": "Every button, chest, Hotbar slot, tier pill, input field, modal panel, icon pixel, snowflake, and firework particle uses orthogonal `0px` corners; soft pill radii or circular avatars violate the voxel world.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do keep every interactive primitive, panel, icon pixel, and canvas particle strictly orthogonal (`0px` radius) under The Zero-Radius Voxel Rule.",
+      "Do reserve Enchanted Violet, Diamond Cyan, Emerald Green, and Oak Brown strictly for reward-tier identity under The Rarity Metal Isolation Rule.",
+      "Do use `Press Start 2P` or `Silkscreen` with `tabular-nums` for numbers and rarity badges while rendering all Thai headings, labels, and blessings in `Chakra Petch` 600–700.",
+      "Do pair raised interactive controls with top-left bright bevels and bottom-right dark bevels, inverting bevel polarity for recessed inputs, Hotbar wells, pressed buttons, and opened blocks.",
+      "Do keep hover wiggle and mining shake animations on the inner chest surface only so the outer click hitbox never shifts under the pointer.",
+      "Do honor `prefers-reduced-motion` by disabling continuous wiggle, shake, sheen, pulse, and glint animations and shortening break delay to `120ms` while keeping crisp static states, reduced particles, and clear tier feedback intact."
+    ],
+    "donts": [
+      "Don't introduce vertical or horizontal scrolling on the main 21-box game board at 1280×720 or 1920×1080—scrolling belongs strictly inside utility modals.",
+      "Don't substitute native OS emojis for the handcrafted 16×16 crisp-edge pixel SVG icon set.",
+      "Don't apply soft rounded pill corners (`border-radius >= 6px`), frosted glass dashboard cards, or blurred neon glows to buttons or Treasure Chests.",
+      "Don't apply `Press Start 2P` or `Silkscreen` to Thai sentences—neither bitmap font carries Thai glyphs, causing jagged fallback mismatches.",
+      "Don't rely on external audio MP3 URLs or third-party font CDNs at runtime; keep fonts self-hosted and audio procedurally synthesized via Web Audio API so offline classrooms never break.",
+      "Don't reuse destructive Crimson Red (`#991b1b` / `#ef4444`) on non-destructive navigation or confirmation buttons."
+    ]
+  }
+}

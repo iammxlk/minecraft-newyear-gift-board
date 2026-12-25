@@ -1,0 +1,79 @@
+:root {
+  /* Palette — Minecraft Midnight Festival */
+  --color-sky-zenith: #070e20;
+  --color-sky-mid: #0f1d3d;
+  --color-sky-horizon: #1a2f5b;
+
+  --color-stone-deep: #151822;
+  --color-stone-panel: #222634;
+  --color-stone-slot: #2c3142;
+  --color-stone-light: #4a5168;
+  --color-stone-highlight: #6e7794;
+  --color-obsidian-ink: #0b0d14;
+
+  /* Unopened Golden Lucky Block */
+  --color-block-gold: #e6a82e;
+  --color-block-gold-bright: #f7c948;
+  --color-block-gold-top: #ffe680;
+  --color-block-gold-deep: #9c6010;
+  --color-block-gold-edge: #4e2e06;
+  --color-ribbon-red: #d9383a;
+  --color-ribbon-highlight: #ff6b6d;
+
+  /* Rarity Metals */
+  --color-legendary-bg: #1c0d35;
+  --color-legendary-mid: #7e22ce;
+  --color-legendary-accent: #c084fc;
+  --color-legendary-gold: #facc15;
+  --color-legendary-text: #fef3c7;
+
+  --color-epic-bg: #0c2636;
+  --color-epic-accent: #2de2e6;
+  --color-epic-light: #a5f8fa;
+
+  --color-rare-bg: #0c291c;
+  --color-rare-accent: #2ce870;
+  --color-rare-gold: #facc15;
+  --color-rare-light: #bbf7d0;
+
+  --color-common-bg: #271a11;
+  --color-common-accent: #c98948;
+  --color-common-light: #fde6c8;
+
+  /* Semantic & Text */
+  --color-xp-green: #55ff55;
+  --color-xp-deep: #22a838;
+  --color-danger: #ef4444;
+  --color-danger-deep: #991b1b;
+
+  --color-text-primary: #f8fafc;
+  --color-text-secondary: #cbd5e1;
+  --color-text-muted: #94a3b8;
+
+  /* Typography */
+  --font-pixel: "Press Start 2P", "Silkscreen", monospace;
+  --font-pixel-ui: "Silkscreen", "Chakra Petch", sans-serif;
+  --font-thai: "Chakra Petch", "Segoe UI", Tahoma, sans-serif;
+
+  /* Geometry — Voxel crisp pixel corners */
+  --radius-none: 0px;
+  --radius-pixel: 2px;
+
+  /* Spacing rhythm */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+
+  /* Elevation */
+  --shadow-ambient: 0 10px 26px rgba(4, 8, 20, 0.55);
+  --shadow-modal: 0 24px 64px rgba(3, 6, 16, 0.82);
+
+  /* Motion */
+  --ease-snap: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 140ms;
+  --dur-med: 260ms;
+  --dur-break: 480ms;
+}
